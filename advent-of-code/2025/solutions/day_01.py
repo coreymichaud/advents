@@ -1,7 +1,7 @@
 # Part 1
 
 # Order of inputs
-with open("inputs/day_01_input.txt", "r") as f:
+with open("inputs/day_01.txt", "r") as f:
     combination_order = [line.strip() for line in f]
 
 # Function to count the number of times the combination landed on zero

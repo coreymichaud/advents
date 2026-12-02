@@ -36,7 +36,7 @@ INSERT INTO day_01_2026.children (name, age, town, wishes) VALUES
     ('Emil',  6, 'Reykjavik',['kite', 'sled']),
     ('Freya',10, 'Toronto',  ['microscope', 'puzzle', 'telescope']);
 
-CREATE TABLE day_01_2026.gifts (
+CREATE TABLE day_01_2026.presents (
     child    VARCHAR,
     gift     VARCHAR,
     kind     VARCHAR,
@@ -45,7 +45,7 @@ CREATE TABLE day_01_2026.gifts (
     elf      VARCHAR
 );
 
-INSERT INTO day_01_2026.gifts (child, gift, kind, kg, wrapped, elf) VALUES
+INSERT INTO day_01_2026.presents (child, gift, kind, kg, wrapped, elf) VALUES
     ('Ada',   'telescope',    'science', 3.2, TRUE,  'Bushy'),
     ('Ada',   'chemistry set','science', 1.8, FALSE, 'Pepper'),
     ('Bram',  'sled',         'outdoor', 4.5, TRUE,  'Alabaster'),
@@ -59,12 +59,12 @@ INSERT INTO day_01_2026.gifts (child, gift, kind, kg, wrapped, elf) VALUES
     ('Freya', 'microscope',   'science', 2.4, TRUE,  'Bushy'),
     ('Freya', 'puzzle',       'toy',     0.8, FALSE, 'Alabaster');
 
-CREATE TABLE day_01_2026.town_arrivals (
+CREATE TABLE day_01_2026.route (
     town    VARCHAR,
     arrived TIMESTAMP
 );
 
-INSERT INTO day_01_2026.town_arrivals (town, arrived) VALUES
+INSERT INTO day_01_2026.route (town, arrived) VALUES
     ('Oslo',       TIMESTAMP '2026-12-24 21:40:00'),
     ('Amsterdam', TIMESTAMP '2026-12-24 22:55:00'),
     ('Lisbon',    TIMESTAMP '2026-12-25 00:20:00'),
@@ -72,12 +72,12 @@ INSERT INTO day_01_2026.town_arrivals (town, arrived) VALUES
     ('Reykjavik', TIMESTAMP '2026-12-25 03:30:00'),
     ('Toronto',   TIMESTAMP '2026-12-25 05:10:00');
 
-CREATE TABLE day_01_2026.measurements (
+CREATE TABLE day_01_2026.snowfall (
     measured TIMESTAMP,
     cm       INTEGER
 );
 
-INSERT INTO day_01_2026.measurements (measured, cm) VALUES
+INSERT INTO day_01_2026.snowfall (measured, cm) VALUES
     (TIMESTAMP '2026-12-24 18:00:00',  4),
     (TIMESTAMP '2026-12-24 21:00:00',  9),
     (TIMESTAMP '2026-12-25 00:00:00', 15),

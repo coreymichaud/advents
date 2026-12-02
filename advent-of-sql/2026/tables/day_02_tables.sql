@@ -1,0 +1,2 @@
+-- This uses the same tables as day 1.
+-- If I find that all days use the day 1 table, I will reformat this folder.

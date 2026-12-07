@@ -10,22 +10,34 @@ Hi! This is my work for the [Advent of SQL](https://advent.duckdb.org/) challeng
 
 ### Instructions
 
-1. **Start the DuckDB UI**
+1. **Navigate to the year directory**
 
-   Open a terminal and run:
+   Open a terminal and change into the directory for the year you want to work on:
 
    ```bash
-   duckdb -ui
+   cd <year>
    ```
 
-2. **Create a new notebook**
+2. **Open the DuckDB database**
 
-   Once the DuckDB UI opens in your browser, create a new notebook.
+   Start the DuckDB CLI and connect to the database:
 
-3. **Create the tables**
+   ```bash
+   duckdb database/database_name
+   ```
 
-   In the first notebook cell, paste the table creation SQL for the corresponding day and execute it. This will be created in memory.
+   Replace `database_name` with the name of the database you want to use.
 
-4. **Run the solution**
+3. **Run a solution**
 
-   Add the solution SQL to a new cell and execute it to see the results.
+   From the DuckDB CLI prompt, execute the solution SQL file using `.read`:
+
+   ```sql
+   .read solutions/day_n_solution.sql
+   ```
+
+   Replace `day_n` with the corresponding day number. The SQL file will be executed directly in the DuckDB CLI, and you can inspect the results in the terminal.
+
+4. **Run additional SQL**
+
+   You can also enter SQL statements directly into the DuckDB CLI to explore the data or experiment with queries.

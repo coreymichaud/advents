@@ -1,7 +1,5 @@
 -- THE CHALLENGE: Show the presents without the elf who made them, and with the weight in grams instead of kilograms.
 
-USE day_01_2026;
-
 SELECT
     * EXCLUDE (elf)
     REPLACE (kg * 1000)::INT AS kg
